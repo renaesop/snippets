@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#173e35"><meta name="description" content="A local-first shift planner for repair cafés. Match visitors to skilled volunteers before they have to leave.">
+<title>Bench Relay — Repair café shift planner</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="header-inner"><a class="brand" href="./" aria-label="Bench Relay home"><span class="brandmark" aria-hidden="true">b<span>r</span></span>Bench Relay</a><span class="store-state" id="store-state">Saved on this device</span></div></header>
+<main>
+<section class="intro"><div><p class="eyebrow">REPAIR CAFÉ · SHIFT PLANNER</p><h1>Saturday repair desk</h1><p>Fit each visitor into a qualified volunteer’s 20-minute diagnostic slot before they leave.</p></div><button type="button" id="print" class="quiet">Print handoff</button></section>
+<section class="metrics" aria-label="Shift totals"><div><span>Visitors scheduled</span><strong id="scheduled">–</strong></div><div><span>On the waitlist</span><strong id="waiting">–</strong></div><div><span>Average wait <small>· scheduled visits</small></span><strong id="wait">–</strong></div></section>
+<div class="layout">
+<section class="panel board-panel" aria-labelledby="timeline-title"><div class="panel-title"><div><p class="eyebrow">SHIFT BOARD</p><h2 id="timeline-title">Bench schedule</h2></div><span class="time-label">10:00 – 12:00</span></div>
+<div class="schedule-scroll" tabindex="0" aria-label="Bench schedule, scroll horizontally on small screens"><div id="schedule"></div></div>
+<div class="legend"><span><i class="key electrical"></i>Electrical</span><span><i class="key mechanical"></i>Mechanical</span><span><i class="key textile"></i>Textile</span><span><i class="key off"></i>Off shift</span></div>
+<div class="waitlist"><h3>Waitlist</h3><div id="waitlist"></div></div></section>
+<aside class="panel volunteers"><div class="panel-title"><div><p class="eyebrow">CAPACITY</p><h2>Volunteer benches</h2></div><button class="icon" id="add-bench" aria-label="Add volunteer bench">+</button></div>
+<p class="aside-intro">Toggle a bench to see how a volunteer’s absence changes the queue.</p><div id="benches"></div>
+</aside></div>
+<section class="panel queue"><div class="panel-title"><div><p class="eyebrow">INTAKE</p><h2>Visitor tickets</h2></div><button class="primary" id="add-ticket">+ Add ticket</button></div>
+<div class="table-scroll"><table><thead><tr><th scope="col">Repair item</th><th scope="col">Skill needed</th><th scope="col">Visitor’s window</th><th scope="col">Assignment</th><th scope="col"><span class="sr-only">Edit</span></th></tr></thead><tbody id="tickets"></tbody></table></div>
+</section>
+<footer><div><strong>Bench Relay</strong><span> · Local-first scheduling</span></div><button type="button" id="reset" class="link-button">Restore example shift</button></footer>
+<p role="status" aria-live="polite" class="sr-only" id="status"></p>
+</main>
+<dialog id="editor"><form id="edit-form"><div class="dialog-title"><h2 id="edit-title">Edit ticket</h2><button type="button" data-close aria-label="Close dialog" class="icon">×</button></div>
+<div id="fields"></div><p id="form-error" role="alert"></p><div class="dialog-actions"><button type="button" id="remove" class="danger">Remove</button><button type="button" data-close class="quiet">Cancel</button><button class="primary" type="submit">Save</button></div></form></dialog>
+<script type="module" src="ui.js"></script>
+</body></html>
