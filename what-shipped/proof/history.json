@@ -1,0 +1,68 @@
+{
+  "base": "5b0651658181fa76d2ddc10188609da4d0c99ad5",
+  "target": "1d74ef6343ae5c7e308fbfbdbb0b7444681cca95",
+  "stable": "75704b07923a6cbc6ef678fe4b4e02f44e203c4c",
+  "verbatim": "d85cbac18e78c73c6d967d506cba646bdc457fe1",
+  "results": [
+    {
+      "id": "pier",
+      "tip": "1d74ef6343ae5c7e308fbfbdbb0b7444681cca95",
+      "ancestor": true,
+      "stableMatch": true,
+      "verbatimMatch": true,
+      "data": "{\"separator\":\" \"}",
+      "result": "Harbor A7",
+      "passes": true
+    },
+    {
+      "id": "buoy",
+      "tip": "51ac99019f2d6900648924bf631ccfd828830aba",
+      "ancestor": true,
+      "stableMatch": true,
+      "verbatimMatch": true,
+      "data": "{\"separator\":\"/\"}",
+      "result": "Harbor/A7",
+      "passes": false
+    },
+    {
+      "id": "ferry",
+      "tip": "bb691a42d12f995da99c7cc657c34bb650b809bf",
+      "ancestor": false,
+      "stableMatch": true,
+      "verbatimMatch": true,
+      "data": "{\"separator\":\" \"}",
+      "result": "Harbor A7",
+      "passes": true
+    },
+    {
+      "id": "shoal",
+      "tip": "83eb61f3a6787ab5f9e9ae6fb094999b94799759",
+      "ancestor": false,
+      "stableMatch": true,
+      "verbatimMatch": false,
+      "data": "{\"separator\":\"  \"}",
+      "result": "Harbor  A7",
+      "passes": false
+    },
+    {
+      "id": "cove",
+      "tip": "15a6caae8a119cdb554d15828ebd9e1771c729b2",
+      "ancestor": false,
+      "stableMatch": false,
+      "verbatimMatch": false,
+      "data": "{\"separator\":\"\\u0020\"}",
+      "result": "Harbor A7",
+      "passes": true
+    },
+    {
+      "id": "inlet",
+      "tip": "04a8a54d83281a82c8f355e1efd220fe9b84fa86",
+      "ancestor": false,
+      "stableMatch": false,
+      "verbatimMatch": false,
+      "data": "{\"separator\":\"/\"}",
+      "result": "Harbor/A7",
+      "passes": false
+    }
+  ]
+}

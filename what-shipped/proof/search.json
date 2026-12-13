@@ -1,0 +1,32 @@
+{
+  "pier": {
+    "query": "pier",
+    "objectId": "sha256-4860a906b14ac32dfdd19f316dbb570e42a0c2bfd9aca8f78cd6ebedbb941a96",
+    "receiptId": "qr_ff5432a8db1d41e59f3764f8"
+  },
+  "buoy": {
+    "query": "buoy",
+    "objectId": "sha256-a0fe935e4e7b9e546086431d05ac950b01a3eece738c1d9ccd6f8a478d3d2611",
+    "receiptId": "qr_23d19c70af774108a665a10b"
+  },
+  "ferry": {
+    "query": "ferry",
+    "objectId": "sha256-22cbfdee9cab46b0ceebb85356290c4547ce6ffa109a15b6e307564e1293f725",
+    "receiptId": "qr_b73586ee7815413a8a845b83"
+  },
+  "shoal": {
+    "query": "whitespace collision",
+    "objectId": "sha256-22ad3c921703af9a476dc24d6a55e6c1bf6a24304c5965598e839c5ab5dbc19a",
+    "receiptId": "qr_573a60e92b2f4148bf0a8f07"
+  },
+  "cove": {
+    "query": "cove",
+    "objectId": "sha256-fe2962b40bd2153ca6bf8c55f54922bf18e5b57d7d7b295db9aa6036dcc2c216",
+    "receiptId": "qr_7e19d34b36254a2e89d6c030"
+  },
+  "inlet": {
+    "query": "inlet",
+    "objectId": "sha256-ddaaaa2505e0feba93030bb4304ce85b92df0ca6f21b97abed3dd26dfcd1bd97",
+    "receiptId": "qr_90e995056e84495b9f473b62"
+  }
+}
